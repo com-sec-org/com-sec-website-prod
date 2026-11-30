@@ -121,7 +121,7 @@ const connectedModules: {
       "Map controls to relevant policies and evidence.",
       "Identify gaps and monitor remediation progress.",
     ],
-    note: "Current focus: SOC 2. ISO 27001 and other frameworks are being expanded.",
+    note: "Available: ISO 42001, HIPAA, SOC 2 Type 1 and Type 2. Coming soon: ISO 27001 and HITRUST.",
   },
   {
     icon: FileText,
@@ -285,7 +285,7 @@ const roadmapItems: { icon: LucideIcon; title: string; body: string }[] = [
   {
     icon: ListChecks,
     title: "Framework expansion",
-    body: "ISO 27001 and additional frameworks.",
+    body: "ISO 27001 and HITRUST.",
   },
   {
     icon: Plug,
