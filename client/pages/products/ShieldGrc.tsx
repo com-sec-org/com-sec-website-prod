@@ -472,7 +472,7 @@ export default function ShieldGrc() {
               className="w-full overflow-hidden rounded-2xl border border-gray-100 bg-black shadow-2xl"
             >
               <source
-                src="https://cdn.builder.io/o/assets%2F0ba8b9be18d047ca8e1a6f29e75eea99%2F214f9aee77104b7f84473bcab2ef3ef2?alt=media&token=8b6ee875-daa5-49d8-b2cb-5a254c70cd21&apiKey=0ba8b9be18d047ca8e1a6f29e75eea99"
+                src="https://cdn.builder.io/o/assets%2F0ba8b9be18d047ca8e1a6f29e75eea99%2F954f2b580147431f93f3f00314c4e35b?alt=media&token=d13c73a2-be90-4faa-8dac-7ad24b0de6da&apiKey=0ba8b9be18d047ca8e1a6f29e75eea99"
                 type="video/mp4"
               />
               Your browser does not support embedded video.
