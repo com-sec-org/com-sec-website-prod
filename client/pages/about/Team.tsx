@@ -398,6 +398,12 @@ export default function Team() {
                                       ? "left-[-29%] -top-[20%] w-[150%]"
                                     : member.name === "Cavour Lafleur"
                                       ? "left-[-12.5%] -top-[15.6%] w-[125%]"
+                                    : member.name === "Raj"
+                                      ? "left-[-36.6%] -top-[20.3%] w-[165%]"
+                                    : member.name === "Karanjeet Toor"
+                                      ? "left-[-23.4%] -top-[13%] w-[150%]"
+                                    : member.name === "Roshani"
+                                      ? "left-[-38.5%] -top-[8.5%] w-[180%]"
                                     : "left-[-12.5%] top-0 w-[125%]"
                           }`}
                         />

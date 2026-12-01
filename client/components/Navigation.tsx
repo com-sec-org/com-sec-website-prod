@@ -420,9 +420,30 @@ export function Navigation() {
 
               {/* Products Section */}
               <div className="border-b border-gray-100">
-                <Link to="/products" className="block px-4 py-3 text-sm font-medium text-gray-900 hover:bg-gray-50 transition-colors" onClick={() => setIsMenuOpen(false)}>
-                  Products
-                </Link>
+                <button
+                  className="w-full px-4 py-3 text-left flex items-center justify-between hover:bg-gray-50 transition-colors"
+                  onClick={() => setExpandedSection(expandedSection === "products" ? null : "products")}
+                >
+                  <span className="text-sm font-medium text-gray-900">Products</span>
+                  <ChevronDown className={`h-4 w-4 text-gray-500 transition-transform ${expandedSection === "products" ? "rotate-180" : ""}`} />
+                </button>
+                {expandedSection === "products" && (
+                  <div className="px-4 pb-3 bg-gray-50">
+                    <div className="flex flex-col space-y-1">
+                      <Link to="/products" className="block rounded px-3 py-2 text-sm font-medium text-gray-900 hover:bg-white hover:text-accent transition-colors" onClick={() => setIsMenuOpen(false)}>Overview</Link>
+                      {availableProducts.map((p) => (
+                        <Link
+                          key={p.slug}
+                          to={productPath(p.slug)}
+                          className="block rounded px-3 py-2 text-sm text-gray-700 hover:bg-white hover:text-accent transition-colors"
+                          onClick={() => setIsMenuOpen(false)}
+                        >
+                          {p.name}
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
 
               {/* Resources Section */}
