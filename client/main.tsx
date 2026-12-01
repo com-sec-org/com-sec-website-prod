@@ -175,6 +175,8 @@ import ZeroTrustForStartups from "./pages/resources/blog/ZeroTrustForStartups";
 import BusinessEmailCompromise from "./pages/resources/blog/BusinessEmailCompromise";
 import SecurityPageSoc2 from "./pages/resources/blog/SecurityPageSoc2";
 import BinanceHack from "./pages/resources/blog/BinanceHack";
+import BlackOctober from "./pages/resources/blog/BlackOctober";
+import AiEconomicsOfHacking from "./pages/resources/blog/AiEconomicsOfHacking";
 const queryClient = new QueryClient();
 
 interface Props {
@@ -505,6 +507,8 @@ const App = () => (
               <Route path="/blog/business-email-compromise-the-3-billion-problem-no-one-talks-about-enough" element={<BusinessEmailCompromise />} />
               <Route path="/blog/your-security-page-doesnt-close-deals-a-soc-2-report-does" element={<SecurityPageSoc2 />} />
               <Route path="/blog/the-binance-hack-what-businesses-can-learn-from-a-6-billion-theft" element={<BinanceHack />} />
+              <Route path="/blog/black-october-what-a-month-of-infrastructure-failures-means-for-your-business" element={<BlackOctober />} />
+              <Route path="/blog/935-and-90-hours-ai-just-changed-the-economics-of-hacking" element={<AiEconomicsOfHacking />} />
 
               <Route path="/testimonials" element={<Testimonials />} />
               <Route path="/contact" element={<Contact />} />
