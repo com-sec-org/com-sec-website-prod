@@ -399,7 +399,7 @@ export default function Team() {
                                     : member.name === "Cavour Lafleur"
                                       ? "left-[-12.5%] -top-[15.6%] w-[125%]"
                                     : member.name === "Raj"
-                                      ? "left-[-28.6%] -top-[14%] w-[150%]"
+                                      ? "left-[-36.6%] -top-[20.3%] w-[165%]"
                                     : member.name === "Karanjeet Toor"
                                       ? "left-[-23.4%] -top-[13%] w-[150%]"
                                     : member.name === "Roshani"
