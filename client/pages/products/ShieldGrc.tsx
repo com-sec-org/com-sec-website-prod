@@ -356,6 +356,11 @@ const faqs: { question: string; answer: string }[] = [
     answer:
       "Shield is developed by Com-Sec, a team with hands-on experience in security assessments, compliance readiness, internal audits, risk management, and ongoing security operations. That experience informs how the platform organizes audit evidence, policy approvals, and remediation tracking.",
   },
+  {
+    question: "Do you provide end-to-end compliance support?",
+    answer:
+      "Yes. Com-Sec supports customers across the full compliance journey, from setting up the program and preparing controls and evidence to coordinating with auditors. Independent auditors still perform the formal assessment, and we help your team prepare for and work through that process.",
+  },
 ];
 
 const productSchema = {
