@@ -36,6 +36,12 @@ import {
 } from "lucide-react";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 const PAGE_URL = "https://com-sec.io/products/shield-grc";
 const IMAGE_URL = "https://com-sec.io/images/products/shield-grc-dashboard.webp";
@@ -296,6 +302,49 @@ const roadmapItems: { icon: LucideIcon; title: string; body: string }[] = [
     icon: Sparkles,
     title: "Automation & management",
     body: "Further automation and compliance management capabilities.",
+  },
+];
+
+const faqs: { question: string; answer: string }[] = [
+  {
+    question: "What is Shield GRC?",
+    answer:
+      "Shield GRC is Com-Sec's platform for managing security and compliance work. It brings frameworks, controls, policies, evidence, risks, vendors, tasks, and audit preparation into one workspace.",
+  },
+  {
+    question: "Which compliance frameworks are supported?",
+    answer:
+      "ISO 42001, HIPAA, and SOC 2 (Type 1 and Type 2) are available today. ISO 27001 and HITRUST are on the roadmap.",
+  },
+  {
+    question: "Which systems can Shield GRC connect to?",
+    answer:
+      "Shield connects to AWS, GitHub, Google Workspace, Microsoft Entra ID / Microsoft 365, and endpoint and device monitoring. The connector catalog grows over time, and availability depends on the current supported list.",
+  },
+  {
+    question: "Does Shield GRC make us audit-ready or certified?",
+    answer:
+      "Shield helps you organize evidence, track control readiness, and close gaps before an audit. Independent auditors and certification bodies perform the assessments and issue any reports or certifications.",
+  },
+  {
+    question: "Does Shield GRC fix security issues automatically?",
+    answer:
+      "No. Shield runs supported automated checks, surfaces failed checks and gaps, and tracks remediation tasks. Your team makes the fixes and attaches evidence to the task.",
+  },
+  {
+    question: "Who is Shield GRC built for?",
+    answer:
+      "It suits startups and growing companies, SaaS and technology companies, security and compliance teams, and organizations preparing for an audit.",
+  },
+  {
+    question: "How do we get started?",
+    answer:
+      "Request a demo and we will walk you through setting up your workspace, configuring your compliance requirements, and connecting your supported systems.",
+  },
+  {
+    question: "Will Shield support more frameworks and integrations?",
+    answer:
+      "Yes. Expanding frameworks, integrations, and automation is on the current roadmap.",
   },
 ];
 
@@ -756,6 +805,30 @@ export default function ShieldGrc() {
                 </div>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section className="bg-gradient-to-br from-gray-50 via-white to-blue-50 py-16 sm:py-24">
+          <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+            <SectionHeading eyebrow="FAQ" title="Frequently Asked Questions" />
+
+            <Accordion type="single" collapsible className="space-y-3">
+              {faqs.map(({ question, answer }) => (
+                <AccordionItem
+                  key={question}
+                  value={question}
+                  className="rounded-2xl border border-gray-100 bg-white px-6 shadow-lg data-[state=open]:border-orange-200"
+                >
+                  <AccordionTrigger className="py-5 text-left text-base font-semibold text-primary hover:no-underline">
+                    {question}
+                  </AccordionTrigger>
+                  <AccordionContent className="pb-5 text-sm leading-relaxed text-gray-700">
+                    {answer}
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
           </div>
         </section>
 
