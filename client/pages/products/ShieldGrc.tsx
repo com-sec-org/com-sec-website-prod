@@ -346,6 +346,16 @@ const faqs: { question: string; answer: string }[] = [
     answer:
       "Yes. Expanding frameworks, integrations, and automation is on the current roadmap.",
   },
+  {
+    question: "Why choose Shield?",
+    answer:
+      "Shield keeps policies, controls, evidence, risks, tasks, and monitoring results in one workspace, so your team spends less time searching and more time on what needs attention. It also shows who owns each remediation task and which items are overdue.",
+  },
+  {
+    question: "What expertise sits behind Shield?",
+    answer:
+      "Shield is developed by Com-Sec, a team with hands-on experience in security assessments, compliance readiness, internal audits, risk management, and ongoing security operations. That experience informs how the platform organizes audit evidence, policy approvals, and remediation tracking.",
+  },
 ];
 
 const productSchema = {
