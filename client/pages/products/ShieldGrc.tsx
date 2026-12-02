@@ -450,6 +450,8 @@ function ConnectedShowcase() {
 }
 
 export default function ShieldGrc() {
+  const [visibleFaqCount, setVisibleFaqCount] = useState(5);
+
   return (
     <div className="min-h-screen bg-white">
       <Helmet>
@@ -824,7 +826,7 @@ export default function ShieldGrc() {
             <SectionHeading eyebrow="FAQ" title="Frequently Asked Questions" />
 
             <Accordion type="single" collapsible className="space-y-3">
-              {faqs.map(({ question, answer }) => (
+              {faqs.slice(0, visibleFaqCount).map(({ question, answer }) => (
                 <AccordionItem
                   key={question}
                   value={question}
@@ -839,6 +841,17 @@ export default function ShieldGrc() {
                 </AccordionItem>
               ))}
             </Accordion>
+            {visibleFaqCount < faqs.length && (
+              <div className="mt-8 text-center">
+                <button
+                  type="button"
+                  onClick={() => setVisibleFaqCount((count) => count + 5)}
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-orange-200 bg-white px-6 py-3 text-sm font-semibold text-primary shadow-sm transition-all duration-200 hover:border-accent hover:bg-orange-50"
+                >
+                  Load more
+                </button>
+              </div>
+            )}
           </div>
         </section>
 
