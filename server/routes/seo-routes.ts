@@ -1032,4 +1032,18 @@ export const SEO_ROUTES: Record<string, PageSEO> = {
     canonical: `${BASE_URL}/blog/the-code-you-didnt-write-how-a-third-party-script-hack-hit-178-companies`,
     image: `${BASE_URL}/images/blog-images/the-code-you-didnt-write-how-a-third-party-script-hack-hit-178-companies.png`,
   },
+  "/blog/black-october-what-a-month-of-infrastructure-failures-means-for-your-business": {
+    title: "Black October: What a Month of Infrastructure Failures Means for Your Business",
+    description:
+      "Microsoft 365, the FAA, and Workday failed within days of each other. Here's how to build a one-page business continuity plan before the next outage.",
+    canonical: `${BASE_URL}/blog/black-october-what-a-month-of-infrastructure-failures-means-for-your-business`,
+    image: `${BASE_URL}/images/blog-images/black-october-what-a-month-of-infrastructure-failures-means-for-your-business.png`,
+  },
+  "/blog/935-and-90-hours-ai-just-changed-the-economics-of-hacking": {
+    title: "$935 and 90 Hours: AI Just Changed the Economics of Hacking",
+    description:
+      "Forescout researchers found 99 vulnerabilities in 90 hours for $935 in AI compute. Here's what that means for attackers, defenders, and startup security.",
+    canonical: `${BASE_URL}/blog/935-and-90-hours-ai-just-changed-the-economics-of-hacking`,
+    image: `${BASE_URL}/images/blog-images/935-and-90-hours-ai-just-changed-the-economics-of-hacking.png`,
+  },
 };

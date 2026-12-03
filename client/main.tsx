@@ -177,6 +177,8 @@ import SecurityPageSoc2 from "./pages/resources/blog/SecurityPageSoc2";
 import BinanceHack from "./pages/resources/blog/BinanceHack";
 import FireworksAiBreach from "./pages/resources/blog/FireworksAiBreach";
 import ThirdPartyScriptHack from "./pages/resources/blog/ThirdPartyScriptHack";
+import BlackOctober from "./pages/resources/blog/BlackOctober";
+import AiEconomicsOfHacking from "./pages/resources/blog/AiEconomicsOfHacking";
 const queryClient = new QueryClient();
 
 interface Props {
@@ -509,6 +511,8 @@ const App = () => (
               <Route path="/blog/the-binance-hack-what-businesses-can-learn-from-a-6-billion-theft" element={<BinanceHack />} />
               <Route path="/blog/one-breach-three-victims-the-fireworks-ai-supply-chain-attack" element={<FireworksAiBreach />} />
               <Route path="/blog/the-code-you-didnt-write-how-a-third-party-script-hack-hit-178-companies" element={<ThirdPartyScriptHack />} />
+              <Route path="/blog/black-october-what-a-month-of-infrastructure-failures-means-for-your-business" element={<BlackOctober />} />
+              <Route path="/blog/935-and-90-hours-ai-just-changed-the-economics-of-hacking" element={<AiEconomicsOfHacking />} />
 
               <Route path="/testimonials" element={<Testimonials />} />
               <Route path="/contact" element={<Contact />} />
