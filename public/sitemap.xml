@@ -350,6 +350,14 @@
     <priority>0.7</priority>
   </url>
     <url>
+    <loc>https://com-sec.io/blog/black-october-what-a-month-of-infrastructure-failures-means-for-your-business</loc>
+    <priority>0.7</priority>
+  </url>
+    <url>
+    <loc>https://com-sec.io/blog/935-and-90-hours-ai-just-changed-the-economics-of-hacking</loc>
+    <priority>0.7</priority>
+  </url>
+    <url>
     <loc>https://com-sec.io/blog/healthcare-breaches-hit-281-in-the-first-half-of-2026</loc>
     <priority>0.7</priority>
   </url>

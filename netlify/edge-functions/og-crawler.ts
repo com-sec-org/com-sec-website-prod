@@ -493,6 +493,24 @@ const OG_ROUTES: Record<string, OgData> = {
     author: "Farbod Fakhrai",
     publishedTime: "2026-11-25T00:00:00Z",
   },
+  "/blog/black-october-what-a-month-of-infrastructure-failures-means-for-your-business": {
+    title: "Black October: What a Month of Infrastructure Failures Means for Your Business",
+    description:
+      "Microsoft 365, the FAA, and Workday all failed within 48 hours, in the middle of a wave of cyberattacks. Here's what it means for how your business plans for outages.",
+    image: `${BASE_URL}/images/blog-images/black-october-what-a-month-of-infrastructure-failures-means-for-your-business.png`,
+    url: `${BASE_URL}/blog/black-october-what-a-month-of-infrastructure-failures-means-for-your-business`,
+    author: "Farbod Fakhrai",
+    publishedTime: "2026-11-30T00:00:00Z",
+  },
+  "/blog/935-and-90-hours-ai-just-changed-the-economics-of-hacking": {
+    title: "$935 and 90 Hours: AI Just Changed the Economics of Hacking",
+    description:
+      "Researchers found 99 vulnerabilities in 90 hours for under a thousand dollars of AI compute. Here's what cheap discovery and faster exploitation mean for your security program.",
+    image: `${BASE_URL}/images/blog-images/935-and-90-hours-ai-just-changed-the-economics-of-hacking.png`,
+    url: `${BASE_URL}/blog/935-and-90-hours-ai-just-changed-the-economics-of-hacking`,
+    author: "Farbod Fakhrai",
+    publishedTime: "2026-12-02T00:00:00Z",
+  },
 };
 
 // ─── HTML builders ────────────────────────────────────────────────────────────
