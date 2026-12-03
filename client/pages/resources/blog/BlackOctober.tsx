@@ -203,7 +203,7 @@ export default function BlackOctober() {
                   </p>
 
                   <p className="text-gray-700 leading-relaxed text-lg">
-                    Microsoft 365 went down for 12 hours across 74 countries. The FAA grounded every flight in America for the second time since 9/11. Workday, the platform millions of companies use for payroll, went offline. Hundreds of organizations were hit by coordinated cyberattacks. North Korean hackers pulled off the largest cryptocurrency theft in history at $6.3 billion. And the Pentagon announced FORTRESS, a plan for every major US military base to operate for 90 days without outside power or supplies.
+                    Microsoft 365 went down for nearly a full day, with problems reported in 74 countries. The FAA grounded every flight in America for the second time since 9/11. Workday, the platform millions of companies use for payroll, went offline. Hundreds of organizations were hit by coordinated cyberattacks. North Korean hackers pulled off the largest cryptocurrency theft in history at $6.3 billion. And the Pentagon announced FORTRESS, a plan for every major US military base to operate for 90 days without outside power or supplies.
                   </p>
 
                   <p className="text-gray-700 leading-relaxed text-lg">
@@ -224,7 +224,7 @@ export default function BlackOctober() {
 
                 <div className="space-y-5">
                   <p className="text-gray-700 leading-relaxed text-lg">
-                    <strong>Microsoft 365 (November 12-13):</strong> Outlook, Teams, OneDrive, and Copilot went down for more than 12 hours. Microsoft attributed it to a defect in a July 2026 update for network gateway servers. Over 130,000 reports hit Downdetector. This was the third major M365 outage of 2026, following incidents in January and August.
+                    <strong>Microsoft 365 (November 12-13):</strong> Outlook, Teams, OneDrive, and Copilot were disrupted for nearly 24 hours. Microsoft attributed it to a defect in a July 2026 update for network gateway servers. Over 130,000 reports hit Downdetector. It followed another major M365 outage in January.
                   </p>
 
                   <p className="text-gray-700 leading-relaxed text-lg">
