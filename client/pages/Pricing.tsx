@@ -1,9 +1,12 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ChevronRight } from "lucide-react";
+import { ChevronDown, ChevronRight } from "lucide-react";
 import { PricingLayout } from "@/components/pricing/PricingLayout";
 
 type PriceItem = { name: string; price: string; billing: string; note: string };
+
+const VISIBLE_ITEMS = 3;
 
 const priceGroups: { title: string; description: string; items: PriceItem[] }[] = [
   {
@@ -82,6 +85,55 @@ const priceGroups: { title: string; description: string; items: PriceItem[] }[] 
   },
 ];
 
+function PriceGroupTable({ group }: { group: { title: string; description: string; items: PriceItem[] } }) {
+  const [expanded, setExpanded] = useState(false);
+  const hiddenCount = group.items.length - VISIBLE_ITEMS;
+  const visibleItems = expanded ? group.items : group.items.slice(0, VISIBLE_ITEMS);
+
+  return (
+    <div className="mb-12 last:mb-0">
+      <div className="mb-4">
+        <h3 className="text-2xl font-bold text-white">{group.title}</h3>
+        <p className="text-slate-400">{group.description}</p>
+      </div>
+      <div className="overflow-x-auto rounded-xl border border-slate-700">
+        <table className="w-full min-w-[640px] text-left text-sm">
+          <thead className="bg-slate-800 text-slate-300">
+            <tr>
+              <th className="px-6 py-3 font-semibold">Service</th>
+              <th className="px-6 py-3 font-semibold">Price</th>
+              <th className="px-6 py-3 font-semibold">Details</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-slate-700 bg-slate-900">
+            {visibleItems.map((item) => (
+              <tr key={item.name} className="align-top hover:bg-slate-800/60">
+                <td className="px-6 py-4 font-semibold text-white">{item.name}</td>
+                <td className="whitespace-nowrap px-6 py-4">
+                  <span className="text-lg font-bold text-orange-400">{item.price}</span>
+                  <span className="ml-1.5 text-slate-400">{item.billing}</span>
+                </td>
+                <td className="px-6 py-4 text-slate-400">{item.note}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        {hiddenCount > 0 && (
+          <button
+            type="button"
+            onClick={() => setExpanded((value) => !value)}
+            aria-expanded={expanded}
+            className="flex w-full items-center justify-center gap-2 border-t border-slate-700 bg-slate-800 px-6 py-3 text-sm font-semibold text-orange-400 transition-colors hover:bg-slate-700 hover:text-orange-300"
+          >
+            {expanded ? "Show less" : `Show ${hiddenCount} more`}
+            <ChevronDown className={`h-4 w-4 transition-transform ${expanded ? "rotate-180" : ""}`} />
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}
+
 export default function Pricing() {
   return (
     <PricingLayout
@@ -121,35 +173,7 @@ export default function Pricing() {
           </div>
 
           {priceGroups.map((group) => (
-            <div key={group.title} className="mb-12 last:mb-0">
-              <div className="mb-4">
-                <h3 className="text-2xl font-bold text-white">{group.title}</h3>
-                <p className="text-slate-400">{group.description}</p>
-              </div>
-              <div className="overflow-x-auto rounded-xl border border-slate-700">
-                <table className="w-full min-w-[640px] text-left text-sm">
-                  <thead className="bg-slate-800 text-slate-300">
-                    <tr>
-                      <th className="px-6 py-3 font-semibold">Service</th>
-                      <th className="px-6 py-3 font-semibold">Price</th>
-                      <th className="px-6 py-3 font-semibold">Details</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-slate-700 bg-slate-900">
-                    {group.items.map((item) => (
-                      <tr key={item.name} className="align-top hover:bg-slate-800/60">
-                        <td className="px-6 py-4 font-semibold text-white">{item.name}</td>
-                        <td className="whitespace-nowrap px-6 py-4">
-                          <span className="text-lg font-bold text-orange-400">{item.price}</span>
-                          <span className="ml-1.5 text-slate-400">{item.billing}</span>
-                        </td>
-                        <td className="px-6 py-4 text-slate-400">{item.note}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </div>
+            <PriceGroupTable key={group.title} group={group} />
           ))}
 
           <div className="mt-14 rounded-xl border border-slate-700 bg-slate-900 p-6 text-sm text-slate-400">
