@@ -2,6 +2,20 @@
 // Publishing: add the article here and its live route in client/main.tsx, then deploy.
 export const allArticles = [
               {
+                id: "your-ai-vendors-vendor-a-practical-guide-to-ai-supply-chain-risk",
+                title: "Your AI Vendor's Vendor: A Practical Guide to AI Supply Chain Risk",
+                excerpt: "Behind every AI tool is a chain of companies you've never evaluated. Here's a five-step guide to mapping, verifying, and planning for AI supply chain risk.",
+                date: "December 5 2026",
+                readTime: "6 min read",
+                author: "Farbod Fakhrai",
+                category: "Risk Management",
+                categoryColor: "bg-sky-100 text-sky-800",
+                featured: false,
+                image: "/images/blog-images/your-ai-vendors-vendor-a-practical-guide-to-ai-supply-chain-risk.png",
+                imageAlt: "Your AI Vendor's Vendor: A Practical Guide to AI Supply Chain Risk",
+                link: "/blog/your-ai-vendors-vendor-a-practical-guide-to-ai-supply-chain-risk",
+              },            
+              {
                 id: "935-and-90-hours-ai-just-changed-the-economics-of-hacking",
                 title: "$935 and 90 Hours: AI Just Changed the Economics of Hacking",
                 excerpt: "Researchers found 99 vulnerabilities in 90 hours for under a thousand dollars of AI compute. Here's what cheap discovery and faster exploitation mean for your security program.",

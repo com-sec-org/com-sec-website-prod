@@ -179,6 +179,7 @@ import FireworksAiBreach from "./pages/resources/blog/FireworksAiBreach";
 import ThirdPartyScriptHack from "./pages/resources/blog/ThirdPartyScriptHack";
 import BlackOctober from "./pages/resources/blog/BlackOctober";
 import AiEconomicsOfHacking from "./pages/resources/blog/AiEconomicsOfHacking";
+import AiSupplyChainRisk from "./pages/resources/blog/AiSupplyChainRisk";
 const queryClient = new QueryClient();
 
 interface Props {
@@ -513,6 +514,7 @@ const App = () => (
               <Route path="/blog/the-code-you-didnt-write-how-a-third-party-script-hack-hit-178-companies" element={<ThirdPartyScriptHack />} />
               <Route path="/blog/black-october-what-a-month-of-infrastructure-failures-means-for-your-business" element={<BlackOctober />} />
               <Route path="/blog/935-and-90-hours-ai-just-changed-the-economics-of-hacking" element={<AiEconomicsOfHacking />} />
+              <Route path="/blog/your-ai-vendors-vendor-a-practical-guide-to-ai-supply-chain-risk" element={<AiSupplyChainRisk />} />
 
               <Route path="/testimonials" element={<Testimonials />} />
               <Route path="/contact" element={<Contact />} />
